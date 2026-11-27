@@ -1,0 +1,6 @@
+{
+  "name": "RuangKuliah",
+  "description": "Aplikasi manajemen jadwal kuliah, tugas harian, pengingat pintar, visualisasi progres, integrasi kalender, dan sistem poin produktivitas mahasiswa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
